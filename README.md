@@ -1,9 +1,7 @@
-# HubSpot-CMS-Modules
-Reusable HubSpot CMS Hub modules built with HubL, HTML, CSS, and JavaScript for modern, responsive websites.
-
 # HubSpot CMS Modules
 
 A collection of reusable HubSpot CMS Hub modules developed by **Softlab Solutions**.
+Reusable HubSpot CMS Hub modules built with HubL, HTML, CSS, and JavaScript for modern, responsive websites.
 
 These modules are designed to help developers build fast, responsive, and scalable HubSpot websites using HubL, HTML, CSS, and JavaScript.
 
